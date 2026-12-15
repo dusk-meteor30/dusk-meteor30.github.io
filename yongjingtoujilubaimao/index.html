@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国同性白毛瘦老头丅v_银发影像纪实_中老年同性情谊视角</title>
+<meta name="description" content="中国同性白毛瘦老头丅v主题影像站点，记录银发瘦削长者的日常、影像与同性情谊叙事，提供节目单、人物手记与观看指南。">
+<meta name="keywords" content="中国同性白毛瘦老头丅v,银发影像,中老年纪实,同志长者,白毛瘦老头">
+<meta property="og:title" content="中国同性白毛瘦老头丅v_银发影像纪实_中老年同性情谊视角">
+<meta property="og:description" content="以银发瘦削长者为镜头的纪录片式影像站，呈现中老年同性情谊的真实日常与影像手记。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#22262e;
+  --ink-2:#4a515e;
+  --line:#e2e6ec;
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --brand:#2f6f6b;
+  --brand-d:#1e4d4a;
+  --brand-l:#e3f0ee;
+  --accent:#c98a4b;
+  --shadow:0 10px 30px rgba(31,45,60,.08);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-l);color:var(--brand-d)}
+.wrap{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-d);color:#dfeeec;font-size:.85rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.45rem 0}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,249,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-d);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-links{
+  display:flex;gap:.15rem;margin-left:auto;list-style:none;padding:0;margin-block:0 0;
+}
+.nav-links a{
+  display:block;padding:.5rem .7rem;border-radius:999px;color:var(--ink-2);
+  font-size:.92rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-l);color:var(--brand-d)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .65rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.searchbox{
+  display:flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  border-radius:999px;padding:.2rem .35rem .2rem .8rem;background:#fff;
+}
+.searchbox input{
+  border:none;background:none;outline:none;width:9.5rem;padding:.3rem 0;
+  font-size:.9rem;color:var(--ink);
+}
+.searchbox button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;cursor:pointer;font-size:.85rem;transition:background .2s;
+}
+.searchbox button:hover{background:var(--brand-d)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 82% -10%, #dbeceb 0%, transparent 62%),
+    radial-gradient(700px 360px at 4% 110%, #f2e6d7 0%, transparent 60%),
+    #f6f7f9;
+  padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .85rem;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.65rem,4.1vw,2.7rem);line-height:1.35;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+h1 span{color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:44em}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.26)}
+.btn-primary:hover{background:var(--brand-d);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-d);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand-d)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;color:#fff;font-size:.85rem;
+  background:linear-gradient(to top,rgba(20,30,35,.82),transparent);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .9rem;text-align:center;box-shadow:0 4px 14px rgba(31,45,60,.04);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-d)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5.5vw,3.8rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.9rem}
+.sec-head h2{
+  font-size:clamp(1.25rem,2.6vw,1.75rem);margin:.2rem 0 .6rem;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.24em;width:.28rem;border-radius:4px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+.alt{background:#eef3f3}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfe0de}
+.card .thumb{position:relative;overflow:hidden;background:#dfe6e8}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tagline{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(30,77,74,.86);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-2);font-size:.89rem;line-height:1.75}
+.meta{font-size:.78rem;color:#7d8694;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem}
+.iconbtn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .7rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.iconbtn:hover{border-color:var(--brand);color:var(--brand-d);background:var(--brand-l)}
+.iconbtn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.iconbtn .n{font-variant-numeric:tabular-nums}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 关于 / 故事 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{position:relative}
+.split figure img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;margin:1.1rem 0 0;color:var(--ink-2);font-size:.94rem;
+}
+.quote em{color:var(--brand-d);font-style:normal;font-weight:600}
+ul.plain{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+ul.plain li{position:relative;padding-left:1.5rem;color:var(--ink-2);font-size:.93rem}
+ul.plain li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 1.3rem .6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.09rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{font-size:.98rem;margin:0 0 .25rem}
+.tl-item span{font-size:.8rem;color:var(--accent);font-weight:600;display:block;margin-bottom:.25rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;margin-top:1rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s,background .2s;
+}
+.faq details[open]{border-color:#bfd9d6;background:#fbfdfd}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:600;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .ans{padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* 评论 */
+.comment-wrap{margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.comment{display:flex;gap:.75rem;padding:.8rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{
+  width:2.3rem;height:2.3rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-l),#f2e3cf);
+  display:grid;place-items:center;font-size:.9rem;color:var(--brand-d);font-weight:700;
+}
+.comment b{font-size:.9rem}
+.comment p{margin:.2rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* 订阅区 */
+.subscribe{
+  background:linear-gradient(135deg,#1e4d4a,#2f6f6b);color:#e8f3f1;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-top:0;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.subscribe p{color:#c9e2df;font-size:.94rem;margin:.4rem 0 0}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:11rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:999px;padding:.68rem 1.1rem;font-size:.92rem;outline:none;
+}
+.sub-form input::placeholder{color:#a8cbc7}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.18)}
+.sub-form button{
+  background:#f0c08a;color:#3a2a16;border:none;border-radius:999px;padding:.68rem 1.35rem;
+  font-weight:700;cursor:pointer;transition:transform .18s,background .2s;font-size:.92rem;
+}
+.sub-form button:hover{background:#f6cf9e;transform:translateY(-2px)}
+
+/* 页脚 */
+footer.site{background:#1a1f26;color:#b9c2cd;padding:2.4rem 0 1.2rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.86rem}
+footer a{color:#b9c2cd}
+footer a:hover{color:#f0c08a}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b95a2;
+}
+
+/* 浮层：回到顶部 / toast / 弹窗 */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(47,111,107,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:var(--brand-d)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2b33;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,26,32,.62);display:none;place-items:center;
+  padding:1.2rem;z-index:90;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:26rem;width:100%;padding:1.4rem;
+  box-shadow:var(--shadow);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin:.2rem 0 .6rem;font-size:1.05rem}
+.modal-box p{margin:0 0 1rem;color:var(--ink-2);font-size:.9rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.5rem}
+
+/* 动效降低 */
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem}
+  .burger{display:block}
+  .searchbox{order:3;width:100%;margin-left:0}
+  .searchbox input{width:100%}
+  .nav{flex-wrap:wrap;position:relative;padding:.6rem 0}
+  .g3,.g2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  section{padding:1.9rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国同性白毛瘦老头丅v",
+  "alternateName":"银发影像纪实站",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"以银发瘦削长者为镜头的纪录片式影像站，呈现中老年同性情谊的真实日常、影像手记与观看指南。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中国同性白毛瘦老头丅v",
+    "url":"https://example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>银发影像纪实 · 中老年同性情谊视角</span>
+    <span>2026年12月3日 更新</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>中国同性白毛瘦老头丅v</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navlinks">
+        <li><a href="#chengpin" class="active">影像节目</a></li>
+        <li><a href="#shouji">人物手记</a></li>
+        <li><a href="#diandu">观点点评</a></li>
+        <li><a href="#jilu">拍摄纪实</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索节目、手记或关键词" aria-label="输入搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">银发影像 · 纪实专访 · 同性情谊</span>
+        <h1 id="hero-title">用镜头记录<span>白毛瘦老头</span>们迟来而真实的情感日常</h1>
+        <p class="lead">
+          中国同性白毛瘦老头丅v 是一个以中老年同性情谊为核心的影像纪实站点。我们把镜头对准街角长椅、清晨公园、老楼阳台与一碗还没凉透的粥，记录那些被岁月洗白头发、却被时间留下温度的瘦削长者。他们的故事不喧哗，却足以让后来者知道：陪伴从来不会因为年纪而失约。
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#chengpin">浏览影像节目</a>
+          <a class="btn btn-ghost" href="#jilu">了解拍摄纪实</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>126</b><span>已上线影像单元</span></div>
+          <div class="stat"><b>48</b><span>受访银发长者</span></div>
+          <div class="stat"><b>9</b><span>城市拍摄驻地</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=1200&q=70"
+             alt="清晨公园长椅上，两位白发瘦削长者并肩坐着交谈，镜头记录中国同性白毛瘦老头丅v纪录片场景"
+             loading="eager">
+        <figcaption>清晨六点的公园长椅，是全片出现频率最高的场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 影像节目 -->
+  <section id="chengpin" aria-labelledby="s1">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s1">影像节目单元</h2>
+        <p>以下节目均围绕中国同性白毛瘦老头丅v 这一主题展开，涵盖城市、县城与乡镇三种生活尺度。每个单元都可独立观看，也能按手记顺序连成一条完整的时间线。使用下方标签筛选，快速定位你关心的银发长者生活切片。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="节目标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="公园" aria-pressed="false">公园日常</button>
+        <button class="chip" data-filter="厨房" aria-pressed="false">厨房与饭桌</button>
+        <button class="chip" data-filter="出行" aria-pressed="false">结伴出行</button>
+        <button class="chip" data-filter="病房" aria-pressed="false">照护现场</button>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-cat="公园" data-search="长椅 清晨 白发 公园 谈话">
+          <div class="thumb">
+            <span class="tagline">公园日常</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70"
+                 alt="雾气中的公园长椅与两位白发瘦削老人侧影，中国同性白毛瘦老头丅v公园日常单元画面">
+          </div>
+          <div class="card-body">
+            <h3>《长椅上的第六年》</h3>
+            <p>两位退休教师在同一个小区住了六年，直到第三年才在长椅上说清彼此的心事。片子没有旁白，只有落叶、方言和钝钝的笑。</p>
+            <div class="meta"><span>时长 12′40″</span><span>·</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">128</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-search="厨房 饭桌 粥 瘦老头 做饭">
+          <div class="thumb">
+            <span class="tagline">厨房与饭桌</span>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70"
+                 alt="老式厨房里一碗热粥与瘦削长者的手，中国同性白毛瘦老头丅v生活细节特写">
+          </div>
+          <div class="card-body">
+            <h3>《两副碗筷》</h3>
+            <p>一位瘦老头天不亮就起来熬粥，另一位负责把药摆成两排。镜头跟着洗菜的水声走，把日常的照顾拍得比任何誓言都重。</p>
+            <div class="meta"><span>时长 9′15″</span><span>·</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">96</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-search="出行 火车 结伴 旅行 银发">
+          <div class="thumb">
+            <span class="tagline">结伴出行</span>
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=70"
+                 alt="两位白发瘦削长者在站台等车，随身带着旧旅行包，中国同性白毛瘦老头丅v出行单元">
+          </div>
+          <div class="card-body">
+            <h3>《慢车票根》</h3>
+            <p>他们用二十年攒下的票根装了一整本相册。这一集跟着慢车走了四个小站，讲述老年人如何把旅行过成两个人的仪式。</p>
+            <div class="meta"><span>时长 15′02″</span><span>·</span><span>2026-09</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">77</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="病房" data-search="病房 照护 医院 守夜 长者">
+          <div class="thumb">
+            <span class="tagline">照护现场</span>
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=70"
+                 alt="医院走廊夜灯下瘦削长者推着另一人轮椅的背影，中国同性白毛瘦老头丅v照护主题影像">
+          </div>
+          <div class="card-body">
+            <h3>《守夜人》</h3>
+            <p>病房里最常见的不是诊断书，而是谁肯留下来过夜。本片记录一位瘦老头照顾失明同伴的九十多天，克制而不煽情。</p>
+            <div class="meta"><span>时长 18′30″</span><span>·</span><span>2026-09</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">154</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="公园" data-search="公园 棋摊 方言 银发 城市">
+          <div class="thumb">
+            <span class="tagline">公园日常</span>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70"
+                 alt="公园树荫下两位白发长者下棋，周围有落叶与旧木凳，中国同性白毛瘦老头丅v城市公园片段">
+          </div>
+          <div class="card-body">
+            <h3>《棋摊第二排》</h3>
+            <p>棋摊上所有人都默认他们是一对搭子。摄影机留在第二排，用旁人视角记录这对银发瘦老头如何被邻里接纳。</p>
+            <div class="meta"><span>时长 11′08″</span><span>·</span><span>2026-08</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">63</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-search="厨房 阳台 晾衣 日常 手记">
+          <div class="thumb">
+            <span class="tagline">厨房与饭桌</span>
+            <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=900&q=70"
+                 alt="老楼阳台上晾衣绳与两件洗旧的衬衫，中国同性白毛瘦老头丅v居家细节镜头">
+          </div>
+          <div class="card-body">
+            <h3>《阳台上的两件衬衫》</h3>
+            <p>本片把整段关系放在一根晾衣绳上：同一块肥皂、两个衣架、一起被风吹干。极简镜头里藏着几十年的默契。</p>
+            <div class="meta"><span>时长 7′52″</span><span>·</span><span>2026-08</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">88</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的节目单元，请尝试其他关键词，或清空搜索框后重新筛选。</p>
+    </div>
+  </section>
+
+  <!-- 人物手记 -->
+  <section id="shouji" class="alt" aria-labelledby="s2">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s2">人物手记与生活切片</h2>
+        <p>影像之外，我们更愿意把这些银发长者当作有姓名的人来写。以下是三段手记，分别关于头发、关于身体、关于同住，也是中国同性白毛瘦老头丅v 内容体系里最常被读者转发的三篇。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=1000&q=70"
+               alt="一位白发瘦削长者在窗边整理旧照片，中国同性白毛瘦老头丅v人物手记配图">
+        </figure>
+        <div>
+          <h3 style="margin-top:0;font-size:1.1rem">关于白头发，他们说这是最省事的记号</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">
+            中国人对白发的态度很复杂，既觉得是衰老，又觉得是资历。我们采访的十余位银发瘦老头里，绝大多数没有染过头发。有人说得直接：染一次要花一上午，还不如去公园多坐一会儿。白头发成了他们彼此辨认的记号，也成了旁人眼中衡量亲疏的刻度。
+          </p>
+          <ul class="plain">
+            <li>理发店选在小区出口第二家，价格十年没怎么变。</li>
+            <li>冬天戴一顶旧毛线帽，帽檐压低，露出半截白发。</li>
+            <li>拍照时不刻意遮住发际线，觉得那是时间的凭据。</li>
+          </ul>
+          <p class="quote">一位受访长者这样说：<em>头发白得早，心就慢得下来，慢下来才看得清身边人。</em></p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3 style="margin-top:0;font-size:1.1rem">瘦，是他们共同的体型，也是共同的隐患</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">
+            镜头里反复出现的瘦削身形，不只是审美问题。我们记录到，这些长者普遍饭量小、牙口弱、睡浅，蛋白质摄入长期不足。节目组因此在拍摄外联时，附上一份简明的营养提示，建议每天保证一次蛋奶、一次豆制品的摄入，并提醒同伴互相关照体重变化。
+          </p>
+          <p style="color:var(--ink-2);font-size:.94rem">
+            不少受访者提到，两人同住之后最大的好处，是有人会盯着自己把饭吃完。一位瘦老头笑说，以前一个人吃饭，饭菜凉了才想起还没动筷子；现在对面坐着人，热乎气儿就留住了。
+          </p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=70"
+               alt="餐桌上简单的家常饭菜与两只瓷碗，中国同性白毛瘦老头丅v关于营养与陪伴的手记配图">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观点点评 -->
+  <section id="diandu" aria-labelledby="s3">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s3">观点点评：银发同性情谊为何值得被看见</h2>
+        <p>围绕中国同性白毛瘦老头丅v 这一主题，我们把观众与嘉宾的讨论整理成三则点评。它们不提供标准答案，只把问题摊开：老年亲密关系如何被家庭、社区与医疗系统接住。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-body">
+            <h3>点评一：被忽略的晚年情感需求</h3>
+            <p>多数家庭把老人的需求简化为吃穿与看病，很少追问他们是否孤独。可孤独恰恰是最磨人的慢性病。银发瘦老头之间的结伴，往往从一块下棋的板凳开始，却能一直走到有人端水喂药的那天。</p>
+            <div class="meta"><span>栏目：观察</span><span>·</span><span>2026-11</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">42</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>点评二：社区如何成为出柜的安全区</h3>
+            <p>纪录片里最动人的一刻，发生在菜市场：摊主习惯性地问一句“今天还是买两份吗”。这种不经意的默许，比任何宣言都更能说明社区的温度。我们看到，老年人更在意被接纳，而不是被讨论。</p>
+            <div class="meta"><span>栏目：观察</span><span>·</span><span>2026-11</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">35</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>点评三：影像留档是对历史的修补</h3>
+            <p>关于中老年同性情谊的影像资料长期稀缺，许多故事随当事人离世而消失。把白毛瘦老头的日常拍下来，既是个人记忆，也是社会档案。我们坚持同期声、不摆拍、不配煽情音乐，尽可能保持现场的粗粝。</p>
+            <div class="meta"><span>栏目：观察</span><span>·</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="iconbtn like" aria-pressed="false">♡ <span class="n">51</span></button>
+              <button class="iconbtn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄纪实 -->
+  <section id="jilu" class="alt" aria-labelledby="s4">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s4">拍摄纪实与时间线</h2>
+        <p>从第一次试拍到片库成形，中国同性白毛瘦老头丅v 走过了一条不算平坦的路。下面这条时间线记录了关键节点，也记录了摄制组在设备、伦理与陪伴方式上的调整。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <span>2024 年春</span>
+          <h3>首次试拍与信任建立</h3>
+          <p>摄制组在三个城市的公园长椅旁驻点两周，只带一支小型机器和一支定焦镜头。起初半数受访者拒绝入镜，后来因为摄影师的“只拍手、不拍脸”约定，逐渐有人愿意坐下来聊几句。</p>
+        </div>
+        <div class="tl-item">
+          <span>2024 年秋</span>
+          <h3>确立伦理规范</h3>
+          <p>形成三条硬性规则：不拍摄医疗纠纷现场、不追问未经同意的性取向、成片前必须由当事人完整过目。这三条规则后来被写进每个单元的片尾字幕。</p>
+        </div>
+        <div class="tl-item">
+          <span>2025 年夏</span>
+          <h3>进入居家空间</h3>
+          <p>随着信任加深，镜头第一次被允许进入老楼的两居室。厨房、阳台和药盒成为新的叙事中心，节目风格也从观察转向陪伴。</p>
+        </div>
+        <div class="tl-item">
+          <span>2026 年冬</span>
+          <h3>片库上线与观众共创</h3>
+          <p>首批节目整理成六个单元上线，并开放观众留言补充线索。多位读者寄来长辈的旧照片与票根，成为后续更新的一手素材。</p>
+        </div>
+      </div>
+
+      <div class="comment-wrap" aria-live="polite">
+        <h3 style="margin:.2rem 0 .4rem;font-size:1rem">观众留言</h3>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林先生</b> <span class="meta" style="display:inline">· 2026-11-28</span>
+            <p>看完《两副碗筷》，想起我家楼下的两位老人。他们每天早上一起买菜，谁先下楼谁就多带一把伞。谢谢你们把这些小事拍下来。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周女士</b> <span class="meta" style="display:inline">· 2026-11-30</span>
+            <p>建议增加营养与就医的实用信息，很多子女不知道该怎么和父亲谈这些事。片子很克制，看的时候不觉得难受，看完会想给家里打电话。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <b>陈同学</b> <span class="meta" style="display:inline">· 2026-12-02</span>
+            <p>作为年轻观众，我第一次意识到老年同性情谊也需要被认真对待。希望能有更多城市取景，尤其想看县城里的生活状态。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="s5">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s5">常见疑问</h2>
+        <p>关于内容范围、观看方式与素材授权的说明如下，方便新读者快速了解中国同性白毛瘦老头丅v 的定位与边界。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>「丅v」在这里指什么？</summary>
+          <div class="ans">它是本站固定使用的主题标记，全站栏目、片尾字幕与页面标题均保持一致写法。读者在站内搜索「丅v」即可检索到全部相关单元，便于形成序列化观看体验。</div>
+        </details>
+        <details>
+          <summary>为什么镜头多聚焦瘦削的长者？</summary>
+          <div class="ans">瘦削是受访群体的共同特征，也是健康隐患的信号。我们把体型作为观察入口，不是为了标签化，而是希望把营养、体重与照护这些容易被忽略的议题带进公众视野。</div>
+        </details>
+        <details>
+          <summary>受访者如何同意出镜？</summary>
+          <div class="ans">每位受访者在拍摄前都会收到一份口头与书面双重说明，明确影像用途、发布范围与撤回方式。成片须由当事人完整观看并确认后方可上线，任何一方提出删除，我们会在三个工作日内撤下。</div>
+        </details>
+        <details>
+          <summary>节目是否有字幕与无障碍版本？</summary>
+          <div class="ans">全部单元提供简体中文字幕与方言对白校订，重点单元另配朗读文本。页面采用语义化结构、图片替代文本与键盘可操作导航，键盘用户可用 Tab 键访问所有交互控件。</div>
+        </details>
+        <details>
+          <summary>可以投稿或提供拍摄线索吗？</summary>
+          <div class="ans">欢迎。我们尤其需要县城与乡镇的线索，以及长者愿意公开的旧照片、票根与信件。可通过页面下方的订阅表单留下联系方式，编辑会在五个工作日内回复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="s6">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="s6">订阅更新，接收下一期银发影像</h2>
+          <p>每月一期，包含新上线的节目单元、人物手记与拍摄手记。我们不会转发你的信息，也不会频繁打扰。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="输入邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>中国同性白毛瘦老头丅v</h3>
+        <p style="font-size:.86rem;line-height:1.8;margin:.4rem 0 0">
+          一个以银发瘦削长者为纪录对象的影像站点，呈现中老年同性情谊的真实日常、手记与观察。内容严格遵循受访者意愿，镜头克制，叙事以陪伴为核心。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#chengpin">影像节目</a></li>
+          <li><a href="#shouji">人物手记</a></li>
+          <li><a href="#diandu">观点点评</a></li>
+          <li><a href="#jilu">拍摄纪实</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul>
+          <li><a href="#chengpin">银发居家长椅</a></li>
+          <li><a href="#chengpin">同性情谊纪实</a></li>
+          <li><a href="#shouji">白发长者手记</a></li>
+          <li><a href="#diandu">老年照护观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与授权</h3>
+        <ul>
+          <li><a href="#faq">素材授权说明</a></li>
+          <li><a href="#faq">线索提交方式</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中国同性白毛瘦老头丅v · 银发影像纪实</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">订阅提示</h3>
+    <p id="modalText">请填写有效的邮箱地址，我们会把下一期节目单发送给你。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+      document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var q = currentQuery.trim().toLowerCase();
+      var text = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = q === '' || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 搜索
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value;
+    applyFilter();
+    document.getElementById('chengpin').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value;
+    applyFilter();
+  });
+
+  // 点赞 / 收藏
+  function bindToggle(btn, onText, offText){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(btn.classList.contains('like')){
+        var n = btn.querySelector('.n');
+        var val = parseInt(n.textContent, 10);
+        if(pressed){ val = val - 1; n.textContent = val; btn.setAttribute('aria-pressed','false'); btn.classList.remove('on'); }
+        else { val = val + 1; n.textContent = val; btn.setAttribute('aria-pressed','true'); btn.classList.add('on'); }
+      } else {
+        btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        btn.classList.toggle('on', !pressed);
+        btn.textContent = pressed ? offText : onText;
+      }
+    });
+  }
+  document.querySelectorAll('.iconbtn.like').forEach(function(b){bindToggle(b);});
+  document.querySelectorAll('.iconbtn.fav').forEach(function(b){bindToggle(b,'★ 已收藏','☆ 收藏');});
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');}, 2200);
+  }
+
+  // 订阅表单
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      modalTitle.textContent = '邮箱格式有误';
+      modalText.textContent = '请检查邮箱地址是否完整，例如 name@example.com。';
+      modal.classList.add('show');
+      return;
+    }
+    modalTitle.textContent = '订阅成功';
+    modalText.textContent = '感谢订阅，下一期银发影像节目单将发送至 ' + email + '。';
+    modal.classList.add('show');
+    subForm.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>

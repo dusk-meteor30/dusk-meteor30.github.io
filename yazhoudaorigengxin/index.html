@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲道日更新_亚洲道每日资讯_道日更新动态观察</title>
+<meta name="description" content="亚洲道日更新提供亚洲道每日更新资讯与动态观察，涵盖区域节奏、主题追踪、栏目日历与读者互动，帮助读者持续掌握亚洲道日更新要点。">
+<meta name="keywords" content="亚洲道日更新,亚洲道每日资讯,道日更新动态观察,亚洲道栏目日历">
+<meta name="geo.region" content="CN-310000">
+<meta name="geo.placename" content="上海">
+<link rel="canonical" href="https://www.asiadaoriupdate.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="亚洲道日更新_亚洲道每日资讯_道日更新动态观察">
+<meta property="og:description" content="亚洲道日更新提供亚洲道每日更新资讯与动态观察，涵盖区域节奏、主题追踪、栏目日历与读者互动。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.asiadaoriupdate.example/#website",
+      "url": "https://www.asiadaoriupdate.example/",
+      "name": "亚洲道日更新",
+      "inLanguage": "zh-CN",
+      "description": "亚洲道日更新是聚焦亚洲道每日更新资讯与动态观察的品牌内容平台。",
+      "publisher": { "@id": "https://www.asiadaoriupdate.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.asiadaoriupdate.example/#organization",
+      "name": "亚洲道日更新编辑中心",
+      "url": "https://www.asiadaoriupdate.example/",
+      "logo": "https://picsum.photos/seed/asiadaori-logo/200/200",
+      "areaServed": "亚洲",
+      "foundingDate": "2018-04-12",
+      "description": "以每日更新为方法、以亚洲道为观察对象的编辑品牌。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.asiadaoriupdate.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "亚洲道日更新是每天几点发布？",
+          "acceptedAnswer": { "@type": "Answer", "text": "常规更新窗口为每日 07:30 早报与 20:30 晚报，突发性道日更新动态以加急条形式随时上线。" }
+        },
+        {
+          "@type": "Question",
+          "name": "如何订阅亚洲道每日资讯？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可在页面底部留邮箱订阅，也可保存栏目日历页作为浏览器书签，按区域标签筛选后收藏。" }
+        },
+        {
+          "@type": "Question",
+          "name": "内容可以转载吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "欢迎注明来源与链接后转载，商业使用请先行联系编辑中心取得授权。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#16233a;
+  --ink-2:#3a4a63;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f5fd0;
+  --brand-2:#0f9c8c;
+  --brand-3:#e8a13a;
+  --line:#dbe4f0;
+  --shadow:0 10px 28px rgba(22,35,58,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.85rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.6rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+
+/* 顶部进度条 */
+#readbar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));z-index:60}
+
+/* 页头 */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(244,247,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:1px;display:flex;align-items:center;gap:.5rem;color:var(--ink)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:0}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{padding:.45rem .6rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:#e6eefb;color:var(--brand)}
+.nav a[aria-current="true"]{background:#e6eefb;color:var(--brand);font-weight:600}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+@media (max-width:1024px){
+  .nav{order:3;flex-basis:100%;flex-direction:column;gap:.1rem;max-height:0;overflow:hidden;transition:max-height .3s;margin-left:0}
+  .nav.open{max-height:420px;padding-bottom:.6rem}
+  .burger{display:block;margin-left:auto}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.2rem,6vw,4.4rem) 0;background:
+  radial-gradient(900px 420px at 82% -10%,rgba(15,156,140,.18),transparent 60%),
+  radial-gradient(760px 400px at 6% 0%,rgba(31,95,208,.14),transparent 62%),
+  var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;color:var(--brand);background:#e6eefb;padding:.3rem .8rem;border-radius:999px}
+.hero h1{margin-top:.9rem}
+.hero .lead{font-size:1.05rem;color:var(--ink-2);max-width:46em}
+.kpis{display:flex;gap:1.6rem;flex-wrap:wrap;margin:1.4rem 0 .4rem}
+.kpi strong{display:block;font-size:1.55rem;color:var(--brand)}
+.kpi span{font-size:.85rem;color:var(--ink-2)}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;background:var(--brand);color:#fff}
+.btn:hover{background:#17499f;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn.ghost:hover{background:#e6eefb}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.tagline{font-size:.82rem;font-weight:700;letter-spacing:.1em;color:var(--brand-2);text-transform:uppercase}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 2px 8px rgba(22,35,58,.04);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d5f0}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.chip{display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;background:#e6eefb;color:var(--brand);margin-bottom:.6rem}
+.chip.g{background:#e2f6f2;color:#0b7a6d}
+.chip.y{background:#fdf0dc;color:#9c6a12}
+
+/* 今日版块 */
+.today{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.today-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+@media (max-width:900px){.today-grid{grid-template-columns:1fr}}
+.ledger{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.ledger li{display:grid;grid-template-columns:4.2rem 1fr;gap:.9rem;padding:.85rem 1rem;background:var(--paper);border-radius:12px;border-left:3px solid var(--brand-2)}
+.ledger time{font-weight:800;color:var(--brand);font-size:.9rem}
+.ledger p{margin:0;font-size:.94rem;color:var(--ink-2)}
+.side-note{background:linear-gradient(160deg,#12305f,#1f5fd0);color:#eaf1ff;border-radius:var(--radius);padding:1.5rem}
+.side-note h3{color:#fff}
+.side-note p{color:#cfe0ff;font-size:.93rem}
+.side-note .stat{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.18);padding:.55rem 0;font-size:.9rem}
+.side-note .stat b{color:#fff}
+
+/* 筛选区 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.filters button{padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--brand);color:var(--brand)}
+.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{flex:1 1 260px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink)}
+.search-row input:focus{border-color:var(--brand)}
+.news-item{display:flex;flex-direction:column}
+.news-item .thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem}
+.news-item .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.news-item:hover .thumb img{transform:scale(1.05)}
+.meta{font-size:.8rem;color:#7286a4;margin-bottom:.5rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.9rem}
+.act{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:.35rem .8rem;font-size:.83rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.35rem}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#e6eefb}
+.act.liked{background:#e6eefb;border-color:var(--brand);color:var(--brand);font-weight:600}
+.act.saved{background:#e2f6f2;border-color:#0f9c8c;color:#0b7a6d;font-weight:600}
+.hidden{display:none !important}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem .4rem}
+.timeline li::before{content:"";position:absolute;left:-1.06rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--brand)}
+.timeline h3{margin-bottom:.3rem;font-size:1.05rem}
+.timeline p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* 人物 */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.person{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;cursor:pointer;transition:.25s}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid #e6eefb}
+.person strong{display:block}
+.person span{font-size:.85rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.2rem}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(135deg,#0f9c8c,#12305f);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+@media (max-width:860px){.subscribe{grid-template-columns:1fr}}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d6f1ec}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:none;font-size:.95rem}
+.sub-form button{padding:.75rem 1.4rem;border-radius:999px;border:none;background:#fff;color:#0b7a6d;font-weight:700;cursor:pointer;transition:.2s}
+.sub-form button:hover{transform:translateY(-2px)}
+
+/* footer */
+footer{background:#0f1d33;color:#b8c8dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 悬浮 */
+#toTop{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:55}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:70}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(15,29,51,.55);display:none;place-items:center;padding:1.2rem;z-index:80}
+.modal.show{display:grid}
+.modal-box{background:var(--card);border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal-box h3{margin-top:0}
+.modal-close{margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="readbar"></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top"><span class="mark">道</span>亚洲道日更新</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#today">今日更新</a>
+      <a href="#columns">道日栏目</a>
+      <a href="#feed">动态追踪</a>
+      <a href="#calendar">更新日历</a>
+      <a href="#people">观察者</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日 07:30 / 20:30 双时段更新</span>
+        <h1 id="hero-title">亚洲道日更新：把每天的区域变化，整理成可读的一页</h1>
+        <p class="lead">亚洲道日更新以“每日一更”为节奏，追踪亚洲道沿线的城市、港口、街巷与生活方式变化。我们把零散的道日更新动态归档为早报、晚报与加急条，配上栏目日历与主题标签，让读者在几分钟内完成一次清晰的区域速览，并在长期阅读中看见趋势。</p>
+        <div class="kpis">
+          <div class="kpi"><strong>1,860+</strong><span>累计道日更新条数</span></div>
+          <div class="kpi"><strong>26</strong><span>覆盖城市与海港</span></div>
+          <div class="kpi"><strong>9</strong><span>常设主题栏目</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#today">查看今日更新</a>
+          <a class="btn ghost" href="#calendar">订阅更新日历</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/asiadaori-hero/900/680" width="900" height="680" alt="亚洲道日更新栏目在清晨港口拍摄的街巷与货轮，记录道日更新的区域节奏">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 今日更新 -->
+  <section class="today" id="today" aria-labelledby="today-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Today's Update</span>
+        <h2 id="today-title">今日亚洲道日更新要点</h2>
+        <p>以下为 2026 年 12 月 3 日已确认的道日更新条目，按发布时间排列，编辑部已核对来源与地域范围。</p>
+      </div>
+      <div class="today-grid">
+        <ol class="ledger">
+          <li><time datetime="2026-12-03T07:30">07:30</time><p><strong>早报｜港口群联动提速</strong>：三处集装箱码头完成夜间调度衔接，亚洲道日更新记录显示，跨区货运等待时长较上月下降约八个百分点。</p></li>
+          <li><time datetime="2026-12-03T09:10">09:10</time><p><strong>街巷｜旧市集改造启用</strong>：以步行为优先的街区重新开放，商户在保留原有摊位格局的同时增加夜间照明，道日更新动态中相关话题在半天内获得较高关注。</p></li>
+          <li><time datetime="2026-12-03T12:40">12:40</time><p><strong>文化｜工艺联展首日</strong>：来自六个城市的织造与木作匠人同台展出，展览将持续十日，亚洲道每日资讯为其开设独立追踪页。</p></li>
+          <li><time datetime="2026-12-03T15:20">15:20</time><p><strong>交通｜跨海线路微调</strong>：班次间隔由二十分钟压缩至十二分钟，编辑部同步更新了通行建议，方便读者安排当日行程。</p></li>
+          <li><time datetime="2026-12-03T20:30">20:30</time><p><strong>晚报｜夜生活热力图</strong>：本周夜间客流主要集中在滨水与旧城两片区域，道日更新动态观察栏目给出三处避峰时段提示。</p></li>
+        </ol>
+        <aside class="side-note" aria-label="更新数据速览">
+          <h3>更新数据速览</h3>
+          <p>数据来自编辑部每日归档，用于说明亚洲道日更新的稳定性与覆盖密度。</p>
+          <div class="stat"><span>今日已发布条目</span><b>14</b></div>
+          <div class="stat"><span>待核验线索</span><b>3</b></div>
+          <div class="stat"><span>读者纠错采纳</span><b>7</b></div>
+          <div class="stat"><span>最近更新时间</span><b>20:30</b></div>
+          <div class="stat"><span>下一更新窗口</span><b>明日 07:30</b></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 栏目 -->
+  <section id="columns" aria-labelledby="columns-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Columns</span>
+        <h2 id="columns-title">九个常设栏目，托住每一次道日更新</h2>
+        <p>亚洲道日更新的内容并非随机拼贴，而是由固定栏目分工承接。每个栏目有自己的更新频率、证据标准与写作口径，读者可以按兴趣定向订阅。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="chip">每日</span>
+          <h3>港口与航线</h3>
+          <p>记录码头调度、班轮增减与通道拥堵，是道日更新中数据密度最高的栏目，通常在工作日早报首发。</p>
+        </article>
+        <article class="card">
+          <span class="chip">每日</span>
+          <h3>城际通行</h3>
+          <p>覆盖跨海线路、铁路班次与通勤时间调整。亚洲道日更新会给出替代路线建议，帮助读者把动态落成行程。</p>
+        </article>
+        <article class="card">
+          <span class="chip g">每周</span>
+          <h3>街巷生活</h3>
+          <p>聚焦旧城改造、夜市开闭与步行街规划。这一栏擅长把大变化拆成具体可感的街区细节。</p>
+        </article>
+        <article class="card">
+          <span class="chip y">每周</span>
+          <h3>工艺与器物</h3>
+          <p>报道织造、木作、陶艺等传统工艺的当代处境，配以匠人访谈与展览预告，是读者停留时间最长的栏目。</p>
+        </article>
+        <article class="card">
+          <span class="chip">双周</span>
+          <h3>饮食地图</h3>
+          <p>以季节食材为线索梳理区域饮食变化，道日更新动态观察在这里会标注价格波动与供应周期。</p>
+        </article>
+        <article class="card">
+          <span class="chip g">双周</span>
+          <h3>公共空间</h3>
+          <p>关注公园、广场与滨水岸线的开放与维护，记录一次改造如何改变城市的日常使用节奏。</p>
+        </article>
+        <article class="card">
+          <span class="chip">月度</span>
+          <h3>消费观察</h3>
+          <p>从客流、租约与门店开闭切入，给出稳健的消费趋势判断，避免情绪化的短期结论。</p>
+        </article>
+        <article class="card">
+          <span class="chip y">月度</span>
+          <h3>影像样本</h3>
+          <p>固定机位拍摄同一街角或港口，用时间跨度呈现变化。亚洲道每日资讯为其建立可检索的影像档案。</p>
+        </article>
+        <article class="card">
+          <span class="chip">季度</span>
+          <h3>季度回望</h3>
+          <p>把三个月的道日更新条目重新排布，提炼主线与分歧点，是长期读者最常回看的栏目。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态追踪 -->
+  <section id="feed" aria-labelledby="feed-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Live Feed</span>
+        <h2 id="feed-title">道日更新动态追踪</h2>
+        <p>使用标签筛选或关键词搜索，快速定位你关心的道日更新动态。点按点赞与收藏可记录你的阅读偏好，状态将即时反馈。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按主题筛选动态">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="port" aria-pressed="false">港口航线</button>
+        <button type="button" data-filter="street" aria-pressed="false">街巷生活</button>
+        <button type="button" data-filter="craft" aria-pressed="false">工艺器物</button>
+        <button type="button" data-filter="culture" aria-pressed="false">文化展览</button>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="searchInput">搜索道日更新动态</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如 港口、旧市集、织造…">
+        <button class="btn ghost" type="button" id="clearSearch">清空</button>
+      </div>
+      <p id="filterInfo" role="status" aria-live="polite" style="font-size:.88rem;color:#5b6f8c;margin-top:-.6rem">当前显示全部动态。</p>
+
+      <div class="grid-2" id="feedList">
+
+        <article class="card news-item" data-cat="port" data-text="港口 航线 调度 集装箱 码头 夜间 亚洲道日更新">
+          <div class="thumb"><img src="https://picsum.photos/seed/asiadaori-port/720/450" width="720" height="450" alt="亚洲道日更新港口航线栏目拍摄的集装箱码头夜间调度现场"></div>
+          <div class="meta"><span>港口航线</span><span>12-03 07:30</span></div>
+          <h3>夜间调度衔接后，跨区等待时长明显回落</h3>
+          <p>三处码头完成作业窗口对齐，集装箱流转节奏趋于平稳。编辑部在道日更新中补充了早高峰前后的对比数据，并提示两支船期存在临时调整的可能。</p>
+          <div class="actions">
+            <button class="act like" type="button">♡ <span class="num">128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="#feed">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-cat="street" data-text="旧市集 改造 街区 步行 夜间照明 道日更新动态">
+          <div class="thumb"><img src="https://picsum.photos/seed/asiadaori-market/720/450" width="720" height="450" alt="亚洲道日更新街巷生活栏目记录的旧市集改造后步行街区"></div>
+          <div class="meta"><span>街巷生活</span><span>12-03 09:10</span></div>
+          <h3>旧市集改造启用：摊位格局保留，通行宽度重排</h3>
+          <p>改造以步行为优先，保留原有摊主位置的同时统一了遮雨棚与照明。多位商户反馈晚间客流明显延长，道日更新动态将持续跟踪两周的营业数据。</p>
+          <div class="actions">
+            <button class="act like" type="button">♡ <span class="num">96</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="#feed">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-cat="craft" data-text="织造 木作 工艺 匠人 展览 器物 亚洲道每日资讯">
+          <div class="thumb"><img src="https://picsum.photos/seed/asiadaori-craft/720/450" width="720" height="450" alt="亚洲道日更新工艺器物栏目展示的织造与木作匠人作品"></div>
+          <div class="meta"><span>工艺器物</span><span>12-03 12:40</span></div>
+          <h3>六城匠人工艺联展首日，织造与木作同台</h3>
+          <p>展览以材料与工序为主线，观众可沿动线观察从原料到成品的完整过程。亚洲道每日资讯为本次联展开设独立追踪页，收录访谈与展期安排。</p>
+          <div class="actions">
+            <button class="act like" type="button">♡ <span class="num">214</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="#feed">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-cat="port" data-text="跨海线路 班次 通勤 交通 微调 道日更新">
+          <div class="thumb"><img src="https://picsum.photos/seed/asiadaori-ferry/720/450" width="720" height="450" alt="亚洲道日更新交通追踪栏目拍摄的跨海线路渡轮与候船区"></div>
+          <div class="meta"><span>港口航线</span><span>12-03 15:20</span></div>
+          <h3>跨海线路班次微调，高峰间隔压缩至十二分钟</h3>
+          <p>调整覆盖早晚两个高峰时段，平峰期维持原间隔。编辑部同时更新了换乘步行时间估算，建议跨区通勤者按新时段安排出发。</p>
+          <div class="actions">
+            <button class="act like" type="button">♡ <span class="num">73</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="#feed">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-cat="culture" data-text="夜生活 滨水 旧城 客流 避峰 动态观察">
+          <div class="thumb"><img src="https://picsum.photos/seed/asiadaori-night/720/450" width="720" height="450" alt="亚洲道日更新动态观察栏目记录的滨水夜间客流与人行天桥"></div>
+          <div class="meta"><span>文化展览</span><span>12-03 20:30</span></div>
+          <h3>夜间客流集中于滨水与旧城，三处避峰提示</h3>
+          <p>本周夜间人流呈现双核分布，滨水步道与旧城夜市的高峰重叠时段约两小时。道日更新动态观察建议将用餐与观景次序对调以避开最拥挤区间。</p>
+          <div class="actions">
+            <button class="act like" type="button">♡ <span class="num">156</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="#feed">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-cat="street" data-text="公共空间 公园 滨水岸线 改造 开放 道日更新">
+          <div class="thumb"><img src="https://picsum.photos/seed/asiadaori-park/720/450" width="720" height="450" alt="亚洲道日更新公共空间栏目拍摄的滨水岸线开放区域"></div>
+          <div class="meta"><span>街巷生活</span><span>12-02 19:05</span></div>
+          <h3>滨水岸线二期开放，慢行系统完成闭合</h3>
+          <p>新增两处休憩平台与一段连续自行车道，岸线慢行系统由此闭合。亚洲道日更新在昨日早报中已预告开放时间，今日补充了启用首日的人流与设施状态。</p>
+          <div class="actions">
+            <button class="act like" type="button">♡ <span class="num">89</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-copy="#feed">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p id="noResult" class="hidden" style="padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:#5b6f8c">没有匹配的道日更新动态，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 更新日历 -->
+  <section id="calendar" aria-labelledby="calendar-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Calendar</span>
+        <h2 id="calendar-title">更新日历与节奏说明</h2>
+        <p>亚洲道日更新采用固定节律，便于读者建立阅读预期。以下为本周更新安排与近期重点选题。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <h3>12 月 1 日｜季度回望预热</h3>
+            <p>整理九月至十一月的道日更新条目，梳理港口周转、街区更新与工艺展览三条主线，为年末回望做准备。</p>
+          </li>
+          <li>
+            <h3>12 月 3 日｜工艺联展专题</h3>
+            <p>联展首日发布专题长图与匠人短访谈，亚洲道每日资讯同步上线检索页。</p>
+          </li>
+          <li>
+            <h3>12 月 5 日｜饮食地图：冬季食材</h3>
+            <p>关注根茎类与腌渍物的供应周期，附价格波动区间与推荐到访时段。</p>
+          </li>
+          <li>
+            <h3>12 月 8 日｜影像样本更新</h3>
+            <p>同一机位的第十八组影像上线，对照半年间的街角变化，说明改造前后的使用差异。</p>
+          </li>
+          <li>
+            <h3>12 月 12 日｜消费观察月度稿</h3>
+            <p>以客流与租约为切口，给出年末消费节奏的稳健判断。</p>
+          </li>
+        </ol>
+        <div class="card">
+          <h3>如何把道日更新用进日常</h3>
+          <p>如果你关注通行，建议收藏“港口航线”与“城际通行”两栏，早报时段查看即可完成当天行程判断。</p>
+          <p>如果你关注城市体验，可订阅“街巷生活”与“公共空间”，这两栏每周固定更新，配合周末安排更高效。</p>
+          <p>如果你在追踪长期变化，建议在月末回看“季度回望”，把零散的道日更新动态连成一条可比较的线索。</p>
+          <p style="margin-bottom:0"><span class="chip g">小提示</span>页面内所有栏目均可通过顶部导航直达，移动端点击右上角菜单即可展开。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察者 -->
+  <section id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Observers</span>
+        <h2 id="people-title">道日更新背后的观察者</h2>
+        <p>编辑部与特约作者分工协作，覆盖港口、街区、工艺与文化四条线。点击卡片可查看其观察方向与近期供稿。</p>
+      </div>
+      <div class="people" id="peopleList">
+        <article class="person" tabindex="0" data-name="林序" data-role="港口航线主笔" data-note="长期驻点跟踪码头调度与班轮变化，主张用可核对的时间序列替代印象判断，负责道日更新中的数据核验流程。">
+          <img src="https://picsum.photos/seed/asiadaori-p1/200/200" width="200" height="200" alt="亚洲道日更新港口航线主笔林序的工作头像">
+          <strong>林序</strong>
+          <span>港口航线主笔</span>
+        </article>
+        <article class="person" tabindex="0" data-name="苏见微" data-role="街巷生活特约" data-note="专注旧城改造与夜市生态，擅长把宏观规划拆解为可感知的街区细节，是道日更新动态观察栏目最稳定的供稿者之一。">
+          <img src="https://picsum.photos/seed/asiadaori-p2/200/200" width="200" height="200" alt="亚洲道日更新街巷生活特约观察者苏见微的工作头像">
+          <strong>苏见微</strong>
+          <span>街巷生活特约</span>
+        </article>
+        <article class="person" tabindex="0" data-name="郑庚" data-role="工艺器物编辑" data-note="跟进织造、木作与陶艺的当代实践，访谈以工序细节为重，为亚洲道每日资讯提供展览与匠人线索。">
+          <img src="https://picsum.photos/seed/asiadaori-p3/200/200" width="200" height="200" alt="亚洲道日更新工艺器物编辑郑庚的工作头像">
+          <strong>郑庚</strong>
+          <span>工艺器物编辑</span>
+        </article>
+        <article class="person" tabindex="0" data-name="宁知远" data-role="影像样本记录者" data-note="以固定机位持续拍摄同一街角与港口，用时间跨度记录变化，为道日更新提供可回看的影像依据。">
+          <img src="https://picsum.photos/seed/asiadaori-p4/200/200" width="200" height="200" alt="亚洲道日更新影像样本记录者宁知远的工作头像">
+          <strong>宁知远</strong>
+          <span>影像样本记录者</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">关于亚洲道日更新的常见问题</h2>
+        <p>点击问题即可展开答案，内容与页面说明保持一致。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>亚洲道日更新每天几点发布？</summary>
+          <p>常规更新窗口为每日 07:30 早报与 20:30 晚报。若出现需立即告知的港期变化或通行调整，编辑部会以加急条形式随时上线，并在栏目首页标注最近更新时间。</p>
+        </details>
+        <details>
+          <summary>如何订阅亚洲道每日资讯？</summary>
+          <p>可在页面底部填写邮箱订阅早报，也可将“更新日历”一节保存为书签。若希望只看某一类内容，建议先使用动态追踪区的标签筛选，再收藏对应条目。</p>
+        </details>
+        <details>
+          <summary>道日更新动态观察与普通资讯有何区别？</summary>
+          <p>动态观察栏目不追求即时推送，而是把连续数日的条目放在一起比较，标出真正的变化点与阶段性回落，帮助读者分辨噪音与趋势。</p>
+        </details>
+        <details>
+          <summary>内容可以转载或引用吗？</summary>
+          <p>欢迎在注明“亚洲道日更新”及原文链接的前提下转载。商业使用、批量采集与二次改编请先联系编辑中心取得书面授权，我们一般会在两个工作日内回复。</p>
+        </details>
+        <details>
+          <summary>发现内容有误如何反馈？</summary>
+          <p>每篇动态下方均提供复制链接按钮，可将链接与更正说明发送至编辑中心邮箱。经核实成立的更正会直接修订正文并在文末标注修订日期。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="sub-title">把亚洲道日更新，放进你的每一个早晨</h2>
+          <p>订阅后每天 07:30 收到一封简短早报，包含三条关键动态、一条影像样本与本周日历提醒。我们只发送与道日更新有关的内容，随时可退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅早报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>亚洲道日更新</h4>
+        <p style="font-size:.9rem;margin:0">以每日更新为方法，以亚洲道为观察对象的编辑品牌。我们相信稳定的节律比零星的爆点更能说明一个区域正在发生什么。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#today">今日更新</a></li>
+          <li><a href="#columns">道日栏目</a></li>
+          <li><a href="#feed">动态追踪</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#people">观察者团队</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系编辑中心</h4>
+        <ul>
+          <li>邮箱：editor@asiadaoriupdate.example</li>
+          <li>工作时间：周一至周六 09:00–19:00</li>
+          <li>更正与授权：两个工作日内回复</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 亚洲道日更新 编辑中心 · 保留所有权利</span>
+      <span>本页更新时间：2026 年 12 月 3 日 20:30</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">观察者信息</h3>
+    <p id="modalBody" style="color:var(--ink-2);font-size:.95rem"></p>
+    <button class="btn ghost modal-close" type="button" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 阅读进度 */
+  var bar=document.getElementById('readbar');
+  function onScroll(){
+    var h=document.documentElement;
+    var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);
+    bar.style.width=(p*100)+'%';
+    document.getElementById('toTop').classList.toggle('show',h.scrollTop>420);
+    var links=document.querySelectorAll('.nav a');
+    var cur='';
+    document.querySelectorAll('main section[id]').forEach(function(s){
+      if(s.getBoundingClientRect().top<=140) cur=s.id;
+    });
+    links.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href')==='#'+cur ? 'true':'false');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 筛选与搜索 */
+  var items=[].slice.call(document.querySelectorAll('#feedList .news-item'));
+  var filterBtns=[].slice.call(document.querySelectorAll('.filters button'));
+  var input=document.getElementById('searchInput');
+  var info=document.getElementById('filterInfo');
+  var noResult=document.getElementById('noResult');
+  var active='all';
+
+  function apply(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var okCat=(active==='all'||it.dataset.cat===active);
+      var okQ=(!q||it.dataset.text.toLowerCase().indexOf(q)>-1||it.querySelector('h3').textContent.toLowerCase().indexOf(q)>-1||it.querySelector('p').textContent.toLowerCase().indexOf(q)>-1);
+      var show=okCat&&okQ;
+      it.classList.toggle('hidden',!show);
+      if(show) shown++;
+    });
+    noResult.classList.toggle('hidden',shown>0);
+    info.textContent='当前显示 '+shown+' 条道日更新动态'+(q?'（关键词：'+input.value.trim()+'）':'')+'。';
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      active=b.dataset.filter;
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    input.value='';
+    active='all';
+    filterBtns.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.filter==='all'?'true':'false');});
+    apply();
+    input.focus();
+  });
+  apply();
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('#feedList .act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      num.textContent=parseInt(num.textContent,10)+(liked?1:-1);
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      showToast(liked?'已点赞，感谢支持道日更新':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('#feedList .act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏，可在更新日历中回看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.dataset.copy;
+      function done(){showToast('链接已复制，可分享给同行读者');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var t=document.createElement('textarea');
+        t.value=url;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  /* 人物弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var lastFocus=null;
+  function openModal(el){
+    lastFocus=el;
+    modalTitle.textContent=el.dataset.name+' · '+el.dataset.role;
+    modalBody.textContent=el.dataset.note;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('.person').forEach(function(p){
+    p.addEventListener('click',function(){openModal(p);});
+    p.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();openModal(p);}
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal) closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show')) closeModal();});
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      document.getElementById('email').focus();
+      return;
+    }
+    showToast('订阅成功，明日 07:30 送达第一份道日更新早报');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
